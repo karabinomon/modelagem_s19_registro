@@ -40,8 +40,8 @@ Verifique se sua ferramenta de gerenciamento de banco da dados se conectou ao se
 
 ### Passo 3: Criação da Base de Dados
 Crie um novo database para realizar a atividade, um boa prática é usar os comandos:
-* ``CREATE DATABASE nome_do_database``.
-* ``USE nome_do_database``.
+* ``CREATE DATABASE nome_do_database;``.
+* ``USE nome_do_database;``.
 
 ---
 
