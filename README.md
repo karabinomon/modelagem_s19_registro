@@ -1,6 +1,6 @@
 # Registro da Semana 19 - DDL x DML
 
-**Escola Manoel Ignácio** - Desenvolvimento de Sistemas - 2ª série B - 2026  
+**Escola Manoel Ignácio** - Desenvolvimento de Sistemas - 3ª série B - 2026  
 **Banco de Dados** - 3º Bimestre - Semana 19 - Aula 4  
 `nome@dev:~$_`
 
